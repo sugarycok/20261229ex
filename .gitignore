@@ -1,0 +1,34 @@
+# 다운로드 및 설치 파일
+download/
+downloads/
+*.zip
+*.tar.gz
+
+# Eclipse 작업 환경
+.metadata/
+Servers/
+
+# Java 컴파일 및 빌드 파일
+*.class
+build/
+bin/
+target/
+out/
+
+# Tomcat 임시 파일 및 로그
+*.log
+apache-tomcat-*/
+
+# 패키징 결과물
+*.war
+*.ear
+
+# 운영체제 자동 생성 파일
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 환경 변수 및 비밀 정보
+.env
+.env.*
+!.env.example
